@@ -1,0 +1,24 @@
+name: Site Syntax & Smoke Test
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: find assets data scripts -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Run headless DOM & data smoke test
+        run: node scripts/smoke_test.js .

@@ -1,0 +1,50 @@
+/* ==========================================================================
+   SSC CGL 2027 AIR-1 Studio — Master Formula & Rules Library
+   ========================================================================== */
+window.SSC_FORMULAS = [
+  { id: "f-qa-01", subject: "QA", category: "Arithmetic", title: "Percentage Change & Successive %", formula: "Net % = a + b + (a×b)/100", example: "+20% then −20% = 20 − 20 − 4 = −4% (always loss).", trap: "Never assume +x% and −x% cancel out." },
+  { id: "f-qa-02", subject: "QA", category: "Arithmetic", title: "Price × Consumption = Expenditure", formula: "If Price rises by a/b, reduce Consumption by a/(a+b) to keep Expenditure constant", example: "Price +25% (+1/4) → reduce consumption by 1/(4+1) = 1/5 = 20%.", trap: "Do not answer 25% when price rises 25%." },
+  { id: "f-qa-03", subject: "QA", category: "Arithmetic", title: "Profit, Loss & Marked Price Relation", formula: "CP / MP = (100 − Discount%) / (100 + Profit%)", example: "D=10%, P=20% → CP:MP = 90:120 = 3:4.", trap: "Discount is ALWAYS on MP; Profit/Loss is on CP (unless stated otherwise)." },
+  { id: "f-qa-04", subject: "QA", category: "Arithmetic", title: "False Weight Profit Formula", formula: "Profit% = [(True Weight − False Weight) / False Weight] × 100", example: "Uses 800g for 1kg → (200/800)×100 = 25% profit.", trap: "Denominator is the actual weight given (800g), NOT 1000g." },
+  { id: "f-qa-05", subject: "QA", category: "Arithmetic", title: "CI − SI Difference (2 Years & 3 Years)", formula: "2 yrs: D = P(r/100)²  |  3 yrs: D = P(r/100)²(3 + r/100)", example: "P=10,000, r=10%, 2 yrs → D = 10000×0.01 = 100.", trap: "Remember the extra (3 + r/100) multiplier for 3 years." },
+  { id: "f-qa-06", subject: "QA", category: "Arithmetic", title: "Alligation Rule (Weighted Average)", formula: "Cheaper Qty / Dearer Qty = (D − Mean) / (Mean − C)", example: "Mix ₹20 & ₹30 sugar to get ₹24 → (30−24):(24−20) = 6:4 = 3:2.", trap: "Mean price MUST lie strictly between C and D." },
+  { id: "f-qa-07", subject: "QA", category: "Arithmetic", title: "Time & Work Efficiency", formula: "Total Work = LCM(days)  |  M₁D₁H₁/W₁ = M₂D₂H₂/W₂", example: "A=10d, B=15d → LCM=30 (A=3, B=2 units/day) → 30/5 = 6 days.", trap: "Never average days to find combined time." },
+  { id: "f-qa-08", subject: "QA", category: "Arithmetic", title: "Average Speed (Equal Distances)", formula: "Avg Speed = 2xy / (x + y)  [Unit conv: km/h × 5/18 = m/s]", example: "Go 40 km/h, return 60 km/h → 2×40×60/100 = 48 km/h.", trap: "Only use harmonic mean when distances are equal; otherwise Total D / Total T." },
+  { id: "f-qa-09", subject: "QA", category: "Arithmetic", title: "Boats & Streams Core", formula: "Downstream D = B + S  |  Upstream U = B − S  |  B = (D+U)/2, S = (D−U)/2", example: "D=14, U=10 → Boat=12 km/h, Stream=2 km/h.", trap: "Do not confuse speed of boat in still water with downstream speed." },
+  { id: "f-qa-10", subject: "QA", category: "Algebra", title: "Reciprocal Identities", formula: "If x + 1/x = k:  x² + 1/x² = k² − 2  |  x³ + 1/x³ = k³ − 3k", example: "k=4 → x²+1/x² = 14, x³+1/x³ = 64 − 12 = 52.", trap: "For x − 1/x = k, the signs flip to +2 and +3k." },
+  { id: "f-qa-11", subject: "QA", category: "Algebra", title: "Cubic Zero-Sum Identity", formula: "a³ + b³ + c³ − 3abc = (a+b+c)(a²+b²+c²−ab−bc−ca) = 0 if a+b+c=0 or a=b=c", example: "If a+b+c = 0, then a³+b³+c³ = 3abc.", trap: "Check a=b=c case too — very popular in SSC CGL Tier-II." },
+  { id: "f-qa-12", subject: "QA", category: "Number System", title: "Divisibility of 7, 11, 13 & 72", formula: "72 = 8 × 9  |  88 = 8 × 11  |  1001 = 7 × 11 × 13", example: "For 11: |(sum of odd places) − (sum of even places)| = 0 or 11k.", trap: "Always factor into coprime divisors (e.g., 72 = 8×9, NOT 6×12)." },
+  { id: "f-qa-13", subject: "QA", category: "Number System", title: "HCF × LCM & Factors Count", formula: "HCF × LCM = a × b  |  If N = pᵃqᵇrᶜ, Total factors = (a+1)(b+1)(c+1)", example: "72 = 2³ × 3² → (3+1)(2+1) = 12 factors.", trap: "HCF × LCM = product holds strictly for TWO numbers only." },
+  { id: "f-qa-14", subject: "QA", category: "Geometry", title: "Circle Chord & Tangent Theorems", formula: "PT² = PA × PB  |  Angle at centre = 2 × angle at circumference", example: "If PA=4, AB=5, then PB=9 → PT² = 36 → PT = 6.", trap: "Use FULL length PB = PA + AB, not just chord AB." },
+  { id: "f-qa-15", subject: "QA", category: "Geometry", title: "Triangle Centres (Right Triangle)", formula: "Circumradius R = c/2  |  Inradius r = (a + b − c)/2", example: "3-4-5 triangle → R = 2.5, r = (3+4−5)/2 = 1.", trap: "For general triangle, R = abc/(4Δ) and r = Δ/s." },
+  { id: "f-qa-16", subject: "QA", category: "Geometry", title: "Common Pythagorean Triplets", formula: "(3,4,5), (5,12,13), (7,24,25), (8,15,17), (9,40,41), (11,60,61), (12,35,37), (20,21,29)", example: "Multiples also hold: (6,8,10), (9,12,15), (15,20,25).", trap: "Memorizing these saves 25+ seconds per geometry/trig question." },
+  { id: "f-qa-17", subject: "QA", category: "Trigonometry", title: "Sec–Tan & Cosec–Cot Conjugates", formula: "secθ + tanθ = k ⇔ secθ − tanθ = 1/k  |  secθ = (k + 1/k)/2", example: "secθ + tanθ = 5 → secθ = 26/10 = 2.6, tanθ = 2.4.", trap: "Check the sign of quadrant if angle range is given." },
+  { id: "f-qa-18", subject: "QA", category: "Trigonometry", title: "Max/Min of a·sinθ + b·cosθ", formula: "Min = −√(a² + b²)  |  Max = +√(a² + b²)", example: "3sinθ + 4cosθ lies in [−5, +5].", trap: "For a·tan²θ + b·cot²θ, minimum = 2√(ab)." },
+  { id: "f-qa-19", subject: "QA", category: "Mensuration", title: "Cylinder, Cone & Sphere Ratios", formula: "Vol(Cylinder)=πr²h | Vol(Cone)=⅓πr²h | Vol(Sphere)=⁴⁄₃πr³ | Hemisphere TSA=3πr²", example: "Same r and h → Cylinder : Cone = 3 : 1.", trap: "Hemisphere CSA = 2πr², but TSA = 3πr² (adds flat circle)." },
+  { id: "f-re-01", subject: "RE", category: "Clock", title: "Clock Angle Between Hands", formula: "θ = |30H − (11/2)M|   (if θ > 180°, reflex angle = 360° − θ)", example: "At 3:20 → |90 − 110| = 20°.", trap: "Hands coincide 11 times in 12 hrs (22 in 24 hrs), NOT 12/24." },
+  { id: "f-re-02", subject: "RE", category: "Calendar", title: "Odd Days Reference", formula: "100 yrs = 5 odd days | 200 yrs = 3 | 300 yrs = 1 | 400 yrs = 0", example: "Normal year = 1 odd day, Leap year = 2 odd days.", trap: "Century years (1700, 1800, 1900) are NOT leap unless divisible by 400." },
+  { id: "f-re-03", subject: "RE", category: "Alphabet", title: "EJOTY & Reverse Pair Rule", formula: "E=5, J=10, O=15, T=20, Y=25  |  Opposite letters sum to 27 (A+Z, B+Y, ...)", example: "Opposite of G(7) is 27−7 = 20 = T.", trap: "Count positions carefully from LEFT vs RIGHT." },
+  { id: "f-re-04", subject: "RE", category: "Seating & Ranking", title: "Total People in a Row", formula: "Total = Left + Right − 1", example: "12th from left and 15th from right → 12 + 15 − 1 = 26.", trap: "Do not forget to subtract 1 (person counted twice)." },
+  { id: "f-re-05", subject: "RE", category: "Dice", title: "Standard vs Adjacent Dice Rule", formula: "1 common face → rotate clockwise from common face to match opposites.", example: "2 common faces → the remaining 2 faces are opposite each other.", trap: "Opposite faces can NEVER be seen adjacent simultaneously." },
+  { id: "f-en-01", subject: "EN", category: "Grammar", title: "Either-Or / Neither-Nor Verb Rule", formula: "Verb agrees with the NEAREST subject.", example: "Neither the teacher nor the students WERE present.", trap: "With 'as well as / along with / together with', verb agrees with the FIRST subject." },
+  { id: "f-en-02", subject: "EN", category: "Grammar", title: "Conditional Sentences (Types 1–3)", formula: "Type 1: If + V1 → will+V1 | Type 2: If + V2/were → would+V1 | Type 3: If + had+V3 → would have+V3", example: "If he had studied, he would have passed.", trap: "Never put 'would have' inside the 'if' clause." },
+  { id: "f-en-03", subject: "EN", category: "Grammar", title: "Scarcely / Hardly / No Sooner", formula: "Hardly/Scarcely ... when/before  |  No sooner ... than (use inversion!)", example: "No sooner DID he arrive THAN it started raining.", trap: "SSC loves swapping 'than' with 'then' or omitting inversion." },
+  { id: "f-en-04", subject: "EN", category: "Grammar", title: "One of the + Plural Noun + Singular Verb", formula: "One of the + [Plural Noun] + [Singular Verb]", example: "One of the boys IS missing. (Exception: 'one of the boys who ARE...')", trap: "Relative pronoun 'who/which/that' shifts verb agreement to the antecedent." },
+  { id: "f-en-05", subject: "EN", category: "Grammar", title: "Lest ... Should & Too ... To", formula: "Lest is ALWAYS paired with 'should' (never 'not').", example: "Walk carefully lest you SHOULD fall.", trap: "Writing 'lest you should not fall' is a double-negative error." },
+  { id: "f-ga-01", subject: "GA", category: "Polity", title: "Key Fundamental Rights Articles", formula: "Art 14–18 Equality | 19–22 Freedom | 23–24 Exploitation | 25–28 Religion | 29–30 Culture | 32 Remedies", example: "Art 32: Heart and Soul of the Constitution (5 writs).", trap: "Right to Property (Art 300A) is a Legal Right, not Fundamental (44th Amend, 1978)." },
+  { id: "f-ck-01", subject: "CK", category: "Shortcuts", title: "MS Office Essential Shortcuts", formula: "Ctrl+K Hyperlink | Ctrl+Shift+L Filter (Excel) | F2 Edit Cell | F4 Repeat/Abs Ref | F5 Slide Show", example: "In Excel, '$' locks row/column: $A$1 is absolute reference.", trap: "Ctrl+H is Replace (NOT History inside MS Word)." }
+];
+
+window.SSC_QUICK_TABLES = {
+  fractions: [
+    ["1/2", "50%"], ["1/3", "33.33%"], ["1/4", "25%"], ["1/5", "20%"],
+    ["1/6", "16.67%"], ["1/7", "14.28%"], ["1/8", "12.5%"], ["1/9", "11.11%"],
+    ["1/10", "10%"], ["1/11", "9.09%"], ["1/12", "8.33%"], ["1/13", "7.69%"],
+    ["1/14", "7.14%"], ["1/15", "6.67%"], ["1/16", "6.25%"], ["3/8", "37.5%"],
+    ["5/8", "62.5%"], ["7/8", "87.5%"], ["2/3", "66.67%"], ["5/6", "83.33%"]
+  ],
+  squaresCubes: Array.from({ length: 20 }, (_, i) => {
+    const n = i + 11;
+    return [n, n * n, n * n * n];
+  })
+};

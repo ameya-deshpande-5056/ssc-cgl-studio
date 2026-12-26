@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>SSC CGL 2027 AIR-1 Studio — Calm, Beginner-Friendly Preparation</title>
+  <meta name="description" content="A calm, plain-English, ADHD-friendly SSC CGL 2027 preparation studio with 10-step lessons, visual learning, short practice sets, spaced repetition, and CBT mock tests." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D4A3E'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%23ffffff'%3ECG%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/styles.css?v=9" />
+</head>
+<body>
+  <div id="readProgress" aria-hidden="true"></div>
+  <div id="navBackdrop" class="nav-backdrop" hidden></div>
+
+  <!-- Mobile Header -->
+  <header class="mobile-bar">
+    <div class="mobile-brand">
+      <div class="brand-mark brand-mark-sm">CG</div>
+      <strong class="mobile-brand-title">SSC CGL Studio</strong>
+    </div>
+    <div class="mobile-actions">
+      <button class="btn btn-sm" id="mobileFocusBtn" type="button">Focus</button>
+      <button class="btn btn-sm" id="mobileMenuBtn" type="button" aria-label="Open menu">Menu</button>
+    </div>
+  </header>
+
+  <!-- Floating Exit Focus Mode bar (visible only when Focus Mode is active) -->
+  <div id="focusTopBar" class="focus-top-bar" hidden>
+    <span style="font-weight:600;font-size:13px;">Focus Mode — Distractions hidden</span>
+    <div class="row">
+      <span id="focusTimerDisplay" class="chip chip-primary" hidden></span>
+      <button class="btn btn-sm" id="focusTimerPause" type="button" hidden>Pause</button>
+      <button class="btn btn-sm btn-primary" id="focusExitBtn" type="button">Exit Focus</button>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Calm Primary Navigation Rail (ONLY 6 clear items) -->
+    <aside class="nav-rail" id="navRail" aria-label="Primary Navigation">
+      <div class="nav-top">
+        <div class="brand-row">
+          <div class="brand-mark">CG</div>
+          <div>
+            <div class="brand-title">SSC CGL 2027</div>
+            <div class="brand-sub">AIR-1 Studio</div>
+          </div>
+        </div>
+
+        <button class="cmd-trigger" id="cmdOpenBtn" type="button" title="Search lessons, topics &amp; rules (Ctrl+K)">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Search...</span>
+          <span class="kbd">⌘K</span>
+        </button>
+
+        <nav class="nav-list" id="mainNav">
+          <button class="nav-btn active" data-view="dashboard" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+            <span>Home</span>
+          </button>
+          <button class="nav-btn" data-view="learn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span>Learn</span>
+          </button>
+          <button class="nav-btn" data-view="practice" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span>Practice</span>
+          </button>
+          <button class="nav-btn" data-view="exam" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <span>Mock Tests</span>
+          </button>
+          <button class="nav-btn" data-view="revision" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 10h10M7 14h6"/></svg>
+            <span>Revision</span>
+            <span class="nav-badge" id="navRevBadge">5</span>
+          </button>
+          <button class="nav-btn" data-view="analytics" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg>
+            <span>Progress</span>
+          </button>
+        </nav>
+
+        <!-- Persistent quick return to current lesson -->
+        <button class="btn btn-sm btn-primary" id="railContinueBtn" type="button" style="width:100%;margin-top:16px;">
+          Continue Learning →
+        </button>
+      </div>
+
+      <div class="nav-footer">
+        <button class="btn btn-sm" id="focusToggleBtn" type="button" style="width:100%;">Focus Mode</button>
+        <div class="rail-actions">
+          <button class="btn btn-sm" id="themeToggle" type="button" style="flex:1;">Dark Mode</button>
+          <button class="btn btn-sm" id="calcToggle" type="button" title="Quick Calculator">Calc</button>
+        </div>
+        <button class="btn btn-sm btn-ghost health-btn" id="healthCheckBtn" type="button" style="font-size:11px;">Health: OK</button>
+      </div>
+    </aside>
+
+    <!-- Main Dynamic Workspace -->
+    <main class="main-content" id="mainView">
+      <noscript>
+        <h1>SSC CGL 2027 AIR-1 Studio</h1>
+        <p>Please enable JavaScript to read the plain-English lessons and practice questions.</p>
+      </noscript>
+    </main>
+
+    <!-- Persistent Right Lesson Tree Rail (visible on Learn view) -->
+    <aside class="lesson-rail" id="lessonRail" aria-label="Lesson tree" hidden></aside>
+  </div>
+
+  <!-- Quick Safe Calculator Widget -->
+  <div class="calc-widget" id="calcWidget" hidden>
+    <div class="calc-head">
+      <strong>Quick Calculator</strong>
+      <button class="btn btn-sm btn-ghost" id="calcClose" type="button" aria-label="Close calculator">✕</button>
+    </div>
+    <input type="text" class="input tabular" id="calcInput" placeholder="e.g. (20/100)*350" />
+    <div id="calcOut" class="calc-out tabular">0</div>
+    <div class="calc-keys">
+      <button class="calc-key" data-k="sqrt(">√</button>
+      <button class="calc-key" data-k="^">xʸ</button>
+      <button class="calc-key" data-k="(">(</button>
+      <button class="calc-key" data-k=")">)</button>
+      <button class="calc-key" data-k="7">7</button>
+      <button class="calc-key" data-k="8">8</button>
+      <button class="calc-key" data-k="9">9</button>
+      <button class="calc-key" data-k="/">÷</button>
+      <button class="calc-key" data-k="4">4</button>
+      <button class="calc-key" data-k="5">5</button>
+      <button class="calc-key" data-k="6">6</button>
+      <button class="calc-key" data-k="*">×</button>
+      <button class="calc-key" data-k="1">1</button>
+      <button class="calc-key" data-k="2">2</button>
+      <button class="calc-key" data-k="3">3</button>
+      <button class="calc-key" data-k="-">−</button>
+      <button class="calc-key" data-k="0">0</button>
+      <button class="calc-key" data-k=".">.</button>
+      <button class="calc-key" data-k="CLR">C</button>
+      <button class="calc-key" data-k="+">+</button>
+      <button class="calc-key eq" style="grid-column:span 4;" data-k="EQ">Calculate (=)</button>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" hidden>↑ Top</button>
+
+  <!-- Ctrl+K Command Palette -->
+  <div id="cmdPalette" class="modal-backdrop cmd-backdrop" hidden>
+    <div class="cmd-card" role="dialog" aria-label="Search">
+      <div class="cmd-input-row">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="cmdInput" placeholder="Search lessons, topics, formulas, vocab words..." autocomplete="off" />
+        <button class="btn btn-sm btn-ghost" id="cmdCloseBtn" type="button">Esc</button>
+      </div>
+      <div id="cmdResults" class="cmd-results"></div>
+      <div class="cmd-foot">
+        <span><span class="kbd">↑</span> <span class="kbd">↓</span> move</span>
+        <span><span class="kbd">Enter</span> open</span>
+        <span><span class="kbd">Esc</span> close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core Data Bundles -->
+  <script src="assets/monitor.js?v=4"></script>
+  <script src="data/syllabus.js?v=4"></script>
+  <script src="data/lessons/one_reading.js?v=4"></script>
+  <script src="data/lessons/qa_foundations_2.js?v=4"></script>
+  <script src="data/lessons/qa_advanced.js?v=1"></script>
+  <script src="data/lessons/reasoning_full.js?v=1"></script>
+  <script src="data/lessons/english_full.js?v=1"></script>
+  <script src="data/lessons/ga_full.js?v=1"></script>
+  <script src="data/lessons/computer_full.js?v=1"></script>
+  <script src="data/lessons/optional_papers.js?v=1"></script>
+  <script src="data/lessons/syllabus_completions.js?v=1"></script>
+  <script src="data/topics/maths.js?v=5"></script>
+  <script src="data/topics/reasoning.js?v=4"></script>
+  <script src="data/topics/english.js?v=4"></script>
+  <script src="data/topics/ga.js?v=5"></script>
+  <script src="data/topics/computer.js?v=5"></script>
+  <script src="data/topics/statistics.js?v=1"></script>
+  <script src="data/topics/finance_economics.js?v=1"></script>
+  <script src="data/formulas/master_formulas.js?v=2"></script>
+  <script src="data/vocabulary/vocab_deck.js?v=2"></script>
+  <script src="data/current_affairs/ca_feed.js?v=2"></script>
+  <script src="data/pyq/trends.js?v=2"></script>
+  <script src="data/visualizers/catalog.js?v=2"></script>
+  <script src="data/mocks/tier1_sample.js?v=2"></script>
+  <script src="data/mocks/tier2_sample.js?v=2"></script>
+
+  <!-- Modular Application Engines -->
+  <script src="assets/persistence.js?v=2"></script>
+  <script src="assets/revision.js?v=2"></script>
+  <script src="assets/visual_lab.js?v=2"></script>
+  <script src="assets/exam_engine.js?v=2"></script>
+  <script src="assets/analytics.js?v=2"></script>
+  <script src="assets/dashboard.js?v=2"></script>
+  <script src="assets/navigation.js?v=2"></script>
+  <script src="assets/app.js?v=2"></script>
+  <script>
+    if ("serviceWorker" in navigator && (location.protocol === "http:" || location.protocol === "https:")) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

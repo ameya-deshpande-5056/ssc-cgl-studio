@@ -1,0 +1,34 @@
+/* ==========================================================================
+   SSC CGL 2027 AIR-1 Studio — English Vocabulary Vault (SRS-Ready)
+   Categories: Idioms, OWS (One-Word Substitution), Synonyms, Roots, Confusables
+   ========================================================================== */
+window.SSC_VOCAB = [
+  { id: "v-01", type: "Idiom", word: "Bite the bullet", meaning: "Face a difficult or unpleasant situation with courage", example: "He decided to bite the bullet and take the Tier-II mock despite his fear of Quant.", syn: "Face the music", ant: "Shirk responsibility" },
+  { id: "v-02", type: "Idiom", word: "Burn the midnight oil", meaning: "Study or work late into the night", example: "Aspirants burn the midnight oil during the last 30 days before CGL.", syn: "Work tirelessly", ant: "Idle away" },
+  { id: "v-03", type: "Idiom", word: "Spill the beans", meaning: "Reveal a secret accidentally or prematurely", example: "Don't spill the beans about the surprise test.", syn: "Let the cat out of the bag", ant: "Keep under wraps" },
+  { id: "v-04", type: "Idiom", word: "At the eleventh hour", meaning: "At the very last possible moment", example: "He submitted his exam form at the eleventh hour.", syn: "In the nick of time", ant: "Well in advance" },
+  { id: "v-05", type: "Idiom", word: "A blessing in disguise", meaning: "Something that seems bad at first but results in good", example: "Missing that bus was a blessing in disguise because he met his mentor.", syn: "Silver lining", ant: "Unmitigated disaster" },
+  { id: "v-06", type: "Idiom", word: "Hit the nail on the head", meaning: "Describe exactly what is causing a situation or problem", example: "Her analysis of time-management errors hit the nail on the head.", syn: "Pinpoint accurately", ant: "Miss the mark" },
+  { id: "v-07", type: "Idiom", word: "Barking up the wrong tree", meaning: "Looking in the wrong place or accusing the wrong person", example: "If you blame luck instead of accuracy, you are barking up the wrong tree.", syn: "Misdirected effort", ant: "On the right track" },
+  { id: "v-08", type: "Idiom", word: "Once in a blue moon", meaning: "Happening very rarely", example: "He gets a perfect 50/50 in GA only once in a blue moon.", syn: "Seldom", ant: "Frequently" },
+  { id: "v-09", type: "OWS", word: "Ubiquitous", meaning: "Present, appearing, or found everywhere", example: "Smartphones have become ubiquitous in modern classrooms.", syn: "Omnipresent, pervasive", ant: "Rare, scarce" },
+  { id: "v-10", type: "OWS", word: "Ephemeral", meaning: "Lasting for a very short time", example: "Fame without consistent effort is often ephemeral.", syn: "Transient, fleeting", ant: "Permanent, enduring" },
+  { id: "v-11", type: "OWS", word: "Altruist", meaning: "A person who shows selfless concern for the well-being of others", example: "The altruist donated his entire library to village students.", syn: "Philanthropist", ant: "Egoist, misanthrope" },
+  { id: "v-12", type: "OWS", word: "Polyglot", meaning: "A person who knows and can use several languages", example: "Being a polyglot helped her in diplomatic services.", syn: "Multilingual", ant: "Monolingual" },
+  { id: "v-13", type: "OWS", word: "Misogynist", meaning: "A person who dislikes or is prejudiced against women", example: "The author criticized the character's misogynist views.", syn: "Sexist", ant: "Feminist" },
+  { id: "v-14", type: "OWS", word: "Ambidextrous", meaning: "Able to use both left and right hands equally well", example: "An ambidextrous batsman can switch-hit effortlessly.", syn: "Two-handed", ant: "Clumsy" },
+  { id: "v-15", type: "OWS", word: "Fastidious", meaning: "Very attentive to and concerned about accuracy and detail", example: "She is fastidious about checking unit conversions before marking.", syn: "Meticulous, scrupulous", ant: "Careless, slovenly" },
+  { id: "v-16", type: "OWS", word: "Infallible", meaning: "Incapable of making mistakes or being wrong", example: "No single shortcut is infallible in tricky reasoning puzzles.", syn: "Unerring, faultless", ant: "Fallible, flawed" },
+  { id: "v-17", type: "Synonym", word: "Pragmatic", meaning: "Dealing with things sensibly and realistically", example: "Take a pragmatic study target instead of an impossible 16-hour plan.", syn: "Practical, realistic", ant: "Idealistic, impractical" },
+  { id: "v-18", type: "Synonym", word: "Meticulous", meaning: "Showing great attention to detail; very careful and precise", example: "Meticulous error logging doubles your score improvement.", syn: "Thorough, painstaking", ant: "Negligent, sloppy" },
+  { id: "v-19", type: "Synonym", word: "Lethargic", meaning: "Affected by sluggishness or lack of energy", example: "Heavy meals make students lethargic during afternoon mocks.", syn: "Sluggish, indolent", ant: "Energetic, vigorous" },
+  { id: "v-20", type: "Synonym", word: "Gregarious", meaning: "Fond of company; sociable", example: "A gregarious team lead builds strong peer study groups.", syn: "Sociable, affable", ant: "Reclusive, introverted" },
+  { id: "v-21", type: "Synonym", word: "Cacophony", meaning: "A harsh, discordant mixture of sounds", example: "The exam hall should be free from traffic cacophony.", syn: "Din, clamor", ant: "Euphony, harmony" },
+  { id: "v-22", type: "Root", word: "PHIL (love)", meaning: "Greek root meaning love or fondness", example: "Philanthropist (loves mankind), Bibliophile (loves books), Philosophy (love of wisdom).", syn: "—", ant: "MIS (hate)" },
+  { id: "v-23", type: "Root", word: "MAL (bad/evil)", meaning: "Latin root meaning bad, ill, or wrong", example: "Malice (ill will), Malevolent (wishing evil), Malnutrition (poor nutrition).", syn: "—", ant: "BENE (good)" },
+  { id: "v-24", type: "Root", word: "CHRON (time)", meaning: "Greek root meaning time", example: "Chronology (time order), Chronic (long-lasting), Synchronize (same time).", syn: "—", ant: "—" },
+  { id: "v-25", type: "Confusable", word: "Affect vs Effect", meaning: "Affect = verb (to influence) | Effect = noun (the result)", example: "Sleep AFFECTS memory. The EFFECT of revision is clear.", syn: "Influence / Outcome", ant: "—" },
+  { id: "v-26", type: "Confusable", word: "Complement vs Compliment", meaning: "Complement = completes/enhances | Compliment = praise", example: "Speed complements accuracy. She gave a kind compliment.", syn: "Complete / Praise", ant: "—" },
+  { id: "v-27", type: "Confusable", word: "Eminent vs Imminent", meaning: "Eminent = famous & respected | Imminent = about to happen", example: "An eminent scientist warned of an imminent storm.", syn: "Distinguished / Impending", ant: "Obscure / Distant" },
+  { id: "v-28", type: "Confusable", word: "Principle vs Principal", meaning: "Principle = moral rule/law | Principal = head of school or main sum", example: "Follow the principle of compound interest on the principal amount.", syn: "Rule / Main", ant: "—" }
+];
